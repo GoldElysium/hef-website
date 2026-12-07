@@ -52,7 +52,7 @@ importers:
         version: 7.1.2(c9b23517efd621331f416fa9dfd8b4e1)
       '@pixi/sound':
         specifier: ^5.2.3
-        version: 5.2.3(@pixi/assets@7.4.2(@pixi/core@7.4.3))(@pixi/core@7.4.3)
+        version: 5.2.5(@pixi/assets@7.4.2(@pixi/core@7.4.3))(@pixi/core@7.4.3)
       '@pixi/text-html':
         specifier: ^7.4.3
         version: 7.4.3(@pixi/core@7.4.3)(@pixi/display@7.4.3(@pixi/core@7.4.3))(@pixi/sprite@7.4.3(@pixi/core@7.4.3)(@pixi/display@7.4.3(@pixi/core@7.4.3)))(@pixi/text@7.4.3(@pixi/core@7.4.3)(@pixi/sprite@7.4.3(@pixi/core@7.4.3)(@pixi/display@7.4.3(@pixi/core@7.4.3))))
@@ -1685,6 +1685,7 @@ packages:
   '@opentelemetry/sdk-trace-base@1.30.1':
     resolution: {integrity: sha512-jVPgBbH1gCy2Lb7X0AVQ8XAfgg0pJ4nvl8/IiQA6nxOsPvS+0zMJaFSs2ltXe0J6C8dqjcnpyqINDJmU30+uOg==}
     engines: {node: '>=14'}
+    deprecated: Use @opentelemetry/sdk-trace package
     peerDependencies:
       '@opentelemetry/api': '>=1.0.0 <1.10.0'
 
@@ -1924,8 +1925,8 @@ packages:
   '@pixi/settings@7.4.3':
     resolution: {integrity: sha512-SmGK8smc0PxRB9nr0UJioEtE9hl4gvj9OedCvZx3bxBwA3omA5BmP3CyhQfN8XJ29+o2OUL01r3zAPVol4l4lA==}
 
-  '@pixi/sound@5.2.3':
-    resolution: {integrity: sha512-PMWZv3su6ykBUA6roN5OYMOCdl03eunK4iCB4rBbhxCM2qt6h0MFQNymr/DLBOa6AjV3ilOseHLu/9s/YKxYZw==}
+  '@pixi/sound@5.2.5':
+    resolution: {integrity: sha512-4cc8GchPPW2jsSUjRou14UuYFjoNSpLYGwKNyotaB63oqAmfscIRyRdEVvo2j/Sa6mBri9IIXEFu5JkYuOVjgA==}
     peerDependencies:
       '@pixi/assets': ^7.0.0
       '@pixi/core': ^7.0.0
@@ -2470,6 +2471,7 @@ packages:
   '@sentry/cli@2.39.1':
     resolution: {integrity: sha512-JIb3e9vh0+OmQ0KxmexMXg9oZsR/G7HMwxt5BUIKAXZ9m17Xll4ETXTRnRUBT3sf7EpNGAmlQk1xEmVN9pYZYQ==}
     engines: {node: '>= 10'}
+    deprecated: Use the sentry package instead.
     hasBin: true
 
   '@sentry/core@8.55.2':
@@ -6357,6 +6359,7 @@ packages:
 
   node-abort-controller@3.1.1:
     resolution: {integrity: sha512-AGK2yQKIjRuqnc6VkX2Xj5d+QW8xZ87pa1UK6yA6ouUyuxfHuMP6umE5QK7UmTeOAymo+Zx1Fxiuw9rVx8taHQ==}
+    deprecated: This package is no longer needed on supported Node.js versions. Node.js 16+ includes AbortController and AbortSignal as built-in globals. All Node.js versions requiring this polyfill are end-of-life. Use the built-in globals instead.
 
   node-addon-api@6.1.0:
     resolution: {integrity: sha512-+eawOlIgy680F0kBzPUNFhMZGtJ1YmqM6l4+Crf4IkImjYrO/mqPwRMh352g23uIaQKFItcQ64I7KMaJxHgAVA==}
@@ -10213,7 +10216,7 @@ snapshots:
       '@types/css-font-loading-module': 0.0.12
       ismobilejs: 1.1.1
 
-  '@pixi/sound@5.2.3(@pixi/assets@7.4.2(@pixi/core@7.4.3))(@pixi/core@7.4.3)':
+  '@pixi/sound@5.2.5(@pixi/assets@7.4.2(@pixi/core@7.4.3))(@pixi/core@7.4.3)':
     dependencies:
       '@pixi/assets': 7.4.2(@pixi/core@7.4.3)
       '@pixi/core': 7.4.3
